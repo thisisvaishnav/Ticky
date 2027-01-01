@@ -1,5 +1,7 @@
 # Ticky
 
+<img src="Ticky-Checklist.png" width="72" alt="Ticky logo">
+
 A small SwiftUI menu bar app for Apple silicon Macs running macOS 14 or later.
 
 - **Today** — Add tasks, set priorities and move unfinished work to tomorrow.
@@ -8,7 +10,7 @@ A small SwiftUI menu bar app for Apple silicon Macs running macOS 14 or later.
 
 ## Install from source
 
-1. Select **Code → Download ZIP** and extract the archive.
+1. [Download Ticky as a ZIP](https://github.com/thisisvaishnav/Ticky/archive/refs/heads/main.zip) and extract it. You can also use **Code → Download ZIP** on the repository page.
 2. Open Terminal, type `cd ` followed by a space, drag the extracted folder into Terminal and press Return.
 3. Review the installer, then run `bash Install.command`. If prompted, install Apple Command Line Tools and run the command again.
 
